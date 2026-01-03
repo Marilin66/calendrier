@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calendrier académique — Vue publique</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Calendrier académique — Vue publique</h1>
+    <nav>
+      <a href="index.html">Publique</a> |
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label>
+        Année
+        <select id="filter-year">
+          <option value="">Toutes</option>
+        </select>
+      </label>
+
+      <label>
+        Type
+        <input id="filter-type" placeholder="ex: Vacances" />
+      </label>
+
+      <label>
+        Date (YYYY-MM-DD)
+        <input id="filter-date" placeholder="2025-09-01" />
+      </label>
+
+      <label>
+        Début plage
+        <input id="filter-start" placeholder="YYYY-MM-DD" />
+      </label>
+
+      <label>
+        Fin plage
+        <input id="filter-end" placeholder="YYYY-MM-DD" />
+      </label>
+
+      <button id="btn-filter">Filtrer</button>
+      <button id="btn-csv">Télécharger CSV</button>
+    </section>
+
+    <section>
+      <table id="events-table" class="table">
+        <thead>
+          <tr>
+            <th>ID</th><th>Titre</th><th>Type</th><th>Début</th><th>Fin</th><th>Année</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div id="public-msg" class="msg"></div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/public.js"></script>
+</body>
+</html>
